@@ -1,0 +1,27 @@
+DE STALKER - Forge 47.4.0, Minecraft 1.20.1
+
+JE FOTO'S ZITTEN ER AL IN. Wil je ze later wisselen: vervang deze bestanden.
+  Foto 1 (achtervolger): src/main/resources/assets/stalker/textures/entity/chaser.png
+  Foto 2 (jumpscare):    src/main/resources/assets/stalker/textures/gui/jumpscare.png
+
+JAR BOUWEN - optie A (GitHub, niets installeren)
+  1. Maak een account en een nieuwe repository op github.com.
+  2. Upload de inhoud van deze map, inclusief de map .github
+  3. Tabblad Actions > Bouw mod > wacht op het groene vinkje.
+  4. Download "mod" onderaan; daarin zit de jar.
+
+JAR BOUWEN - optie B (op je pc)
+  1. Installeer Java 17 (JDK).
+  2. Download de Forge MDK 1.20.1 - 47.4.0 van files.minecraftforge.net
+  3. Verwijder daarin de map src en kopieer mijn src, build.gradle,
+     settings.gradle en gradle.properties erin.
+  4. Typ in die map:  gradlew build   (Mac/Linux: ./gradlew build)
+  5. De jar staat in build/libs
+
+IN CURSEFORGE
+  Maak een profiel: Minecraft 1.20.1 met Forge 47.4.0.
+  Klik op de drie puntjes > Open Folder > zet de jar in de map mods.
+
+TESTEN (cheats aan)
+  /stalker kijk   zwarte figuur
+  /stalker jaag   meteen achtervolging
